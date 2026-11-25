@@ -1,0 +1,6 @@
+n8n_data/
+shared/
+.env
+*.pdf
+__pycache__/
+*.pyc
