@@ -3,6 +3,7 @@
 > Self-hosted, **$0/month cloud server cost** automation stack built with **Docker + n8n + Gotenberg 8 + Telegram Bot** for spare-part distributors, wholesalers, workshops, and retail warehouses.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hidantec.github.io-ff5c26?style=for-the-badge)](https://hidantec.github.io)
+[![Get Pro Kit](https://img.shields.io/badge/Get_Pro_Kit-lynk.id%2Ftecers-22c55e?style=for-the-badge)](https://lynk.id/tecers/xkd7eo9ry7g2)
 [![Live Demo Bot](https://img.shields.io/badge/Telegram_Demo-@PJM__Yogyabot-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/PJM_Yogyabot)
 
 ---
@@ -70,8 +71,9 @@ Want this deployed for your **warehouse, workshop, pharmacy, or distributor** wi
 - Custom branded multi-page PDF catalogs & role-based access
 - WhatsApp Business / Google Sheets / ERP integration
 
-**Hire Ahmad Budiman (Tecers Production):**
-- 🌐 Website & Pricing: **[https://hidantec.github.io](https://hidantec.github.io)**
+**Get the Ready-to-Import Pro Kit or Hire Ahmad Budiman (Tecers Production):**
+- 🛒 **Buy Full Pro Kit (Importable n8n Workflow JSON + Branded PDF Generator + Guide):** **[https://lynk.id/tecers/xkd7eo9ry7g2](https://lynk.id/tecers/xkd7eo9ry7g2)**
+- 🌐 Website & Custom Setup Pricing: **[https://hidantec.github.io](https://hidantec.github.io)**
 - 💬 WhatsApp (Fast Response): **[+62 812-2190-0326](https://wa.me/6281221900326)**
 - ✉️ Email: `hidan.tec94@gmail.com`
 - 🤖 Live Production Example: **[@PJM_Yogyabot](https://t.me/PJM_Yogyabot)**
