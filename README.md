@@ -71,11 +71,12 @@ Want this deployed for your **warehouse, workshop, pharmacy, or distributor** wi
 - Custom branded multi-page PDF catalogs & role-based access
 - WhatsApp Business / Google Sheets / ERP integration
 
-**Get the Ready-to-Import Pro Kit or Hire Ahmad Budiman (Tecers Production):**
-- 🛒 **Buy Full Pro Kit (Importable n8n Workflow JSON + Branded PDF Generator + Guide):** **[https://lynk.id/tecers/xkd7eo9ry7g2](https://lynk.id/tecers/xkd7eo9ry7g2)**
-- 🌐 Website & Custom Setup Pricing: **[https://hidantec.github.io](https://hidantec.github.io)**
+**Get the Ready-to-Import Pro Kit or Explore Our Full ERP Suite:**
+- 🛒 **Buy Full Pro Kit ($29 Global / IDR 199,000):** **[https://lynk.id/tecers/xkd7eo9ry7g2](https://lynk.id/tecers/xkd7eo9ry7g2)** *(or email `hidan.tecers@gmail.com` for PayPal/Wise/Card USD checkout)*
+- 🏆 **Need Full Accounting, Multi-Warehouse Stock & GPS Field Sales? Check TRAJA ERP:** **[https://hidantec.github.io/traja/](https://hidantec.github.io/traja/)**
+- 🌐 Storefront & Custom Setup: **[https://hidantec.github.io](https://hidantec.github.io)**
 - 💬 WhatsApp (Fast Response): **[+62 812-2190-0326](https://wa.me/6281221900326)**
-- ✉️ Email: `hidan.tec94@gmail.com`
+- ✉️ Email: `hidan.tecers@gmail.com`
 - 🤖 Live Production Example: **[@PJM_Yogyabot](https://t.me/PJM_Yogyabot)**
 
 ---
