@@ -72,8 +72,9 @@ Want this deployed for your **warehouse, workshop, pharmacy, or distributor** wi
 - WhatsApp Business / Google Sheets / ERP integration
 
 **Get the Ready-to-Import Pro Kit or Explore Our Full ERP Suite:**
-- 🛒 **Buy Full Pro Kit ($29 Global / IDR 199,000):** **[https://lynk.id/tecers/xkd7eo9ry7g2](https://lynk.id/tecers/xkd7eo9ry7g2)** *(or email `hidan.tecers@gmail.com` for PayPal/Wise/Card USD checkout)*
-- 🏆 **Need Full Accounting, Multi-Warehouse Stock & GPS Field Sales? Check TRAJA ERP:** **[https://hidantec.github.io/traja/](https://hidantec.github.io/traja/)**
+- 🌍 **Buy Global Edition on Gumroad ($29 USD — Card / PayPal):** **[https://hidantec.gumroad.com/l/n8n-warehouse-pdf-bot](https://hidantec.gumroad.com/l/n8n-warehouse-pdf-bot)**
+- 🛒 **Buy Indonesia Edition on Lynk.id (IDR 199,000):** **[https://lynk.id/tecers/xkd7eo9ry7g2](https://lynk.id/tecers/xkd7eo9ry7g2)**
+- 🏆 **Need Full Accounting, Multi-Warehouse Stock & GPS Field Sales? Check TRAJA ERP ($99):** **[https://hidantec.gumroad.com/l/traja-erp](https://hidantec.gumroad.com/l/traja-erp)**
 - 🌐 Storefront & Custom Setup: **[https://hidantec.github.io](https://hidantec.github.io)**
 - 💬 WhatsApp (Fast Response): **[+62 812-2190-0326](https://wa.me/6281221900326)**
 - ✉️ Email: `hidan.tecers@gmail.com`
